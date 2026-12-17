@@ -32,3 +32,8 @@ footer { border-top:1px solid var(--rule); text-align:center; padding:26px 20px;
 figure.infographic-wide { max-width:560px; margin:0 auto 32px; }
 figure.video { margin:0 0 28px; }
 figure.video video { width:100%; height:auto; display:block; background:#000; }
+.poem { font-family:Georgia,"Times New Roman",serif; font-size:1.1em; line-height:1.7; width:fit-content; max-width:100%; margin:0 auto 36px; }
+.poem p { margin:0 0 1.4em; }
+.social-post { border:1px solid var(--rule); border-radius:10px; padding:24px 24px 4px; margin:0 0 32px; }
+.social-post h3 { margin:4px 0 0.6em; line-height:1.25; }
+.social-post .label { font-size:0.7em; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); }

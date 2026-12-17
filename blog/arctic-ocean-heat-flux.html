@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tracking Heat Flux in the Arctic Ocean - The Circulation Blog</title>
+  <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="../index.html#our-work">&larr; Ocean Circulation Group</a>
+  </div>
+
+  <div class="masthead">
+    <div class="tagline">Ocean Circulation Group &middot; University of Maine</div>
+    <h1 class="blog-name">The Circulation Blog</h1>
+    <div class="tagline" style="margin-top:6px;">SMS491 &mdash; Fall 2026</div>
+  </div>
+
+  <main class="wrap">
+
+    <article class="post">
+      <a class="category" href="#">Student Work</a>
+      <h2>Tracking Heat Flux in the Arctic Ocean</h2>
+      <p class="dek">A research journey timeline by Josie Mansisidor on how heat moved in and out of the Arctic Ocean from 2008 to 2012.</p>
+      <p class="byline">By <strong>Josie Mansisidor</strong> &nbsp;|&nbsp; December 17, 2026 &nbsp;|&nbsp; SMS 491, Fall 2026</p>
+
+      <section class="social-post">
+        <div class="label">Step 1</div>
+        <h3>Inspiration and Premise</h3>
+        <p>While on Hurricane Island I finally grasped how vast the ocean is, and how its reach is far more than a tide or a storm surge. I began thinking about the connection between the Gulf of Maine, the Penobscot Bay, and the nearby oceans, specifically the Atlantic and the Arctic. &ldquo;In the Quadrant, Everything&rdquo; encapsulates the desire to learn more about the land, sea, and sky. I started thinking about the processes that change the ocean and air, and how much of their change can be seen in one variable. The Atlantic Ocean and Arctic Ocean are neighbors, feeling each other&rsquo;s push and pull with Arctic waters coming down the coast of Maine as the Labrador Current.</p>
+        <p>In 2012 the Arctic sea ice area dropped significantly, as the air temperature on Earth rose (Figure 1, Figure 2). Those two variables are correlated, and I wanted to see what other variables are as well. I came across NOAA climate data for &ldquo;heat flux&rdquo;, which is the movement of heat in and out of an object. Latent heat is the matter changing state, while sensible heat increases an object&rsquo;s temperature without changing its state. Heat flux is the combination of the two, with heat going in and out of the ocean through these different processes. I chose to observe the sensible and latent heat flux trends from 2008-2012, so I could see how one year impacts the next, and if there may have been cumulative effects. I chose to observe the Arctic Ocean and a bit of the subpolar region, 60 degrees N. This top section of the globe is a study area to see how sensible and latent heat flux changes over the five years, and hopefully will allow for a comparison of other climate-trends too.</p>
+        <figure class="infographic-wide">
+          <a href="../img/blog/josie_in_the_quadrant.jpg" target="_blank"><img src="../img/blog/josie_in_the_quadrant.jpg" alt="A hand holding a square white quadrat frame over a rocky, seaweed-covered shore, framing a boulder, the bay and a boat"></a>
+          <figcaption>Image: &ldquo;In the Quadrant, Everything&rdquo;; Photo taken on Hurricane island, facing Vinalhaven, Maine by J. Mansisidor.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/blog/josie_sea_ice_minimum.png" target="_blank"><img src="../img/blog/josie_sea_ice_minimum.png" alt="Line graph of annual Arctic sea ice minimum area from 1979 to 2024, with the 2012 low circled in green"></a>
+          <figcaption>Figure 1: &ldquo;Annual Arctic Sea Ice Minimum Area 1979-2024&rdquo;; Graph shows Arctic sea ice minimum area through time, 2012 circled in green as it is the year with the smallest area plotted in the timeseries. Sea ice is an environmental tool for many species required to live in the Arctic. Graph from: NASA/Goddard Space Flight Center Scientific Visualization Studio The Blue Marble data is courtesy of Reto Stockli (NASA/GSFC).</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/blog/josie_surface_temperature.png" target="_blank"><img src="../img/blog/josie_surface_temperature.png" alt="Bar chart of yearly global surface temperature from 1976 to 2024, with 2012 circled in green, yellow lines marking warming patterns and a red bracket under 2008 to 2012"></a>
+          <figcaption>Figure 2: &ldquo;Change in Earth&rsquo;s surface temperature relative to the average of 1991-2020&rdquo;; Blue is cooler than average, red is warmer. Yellow lines are patterns noticed in the increasing heat. 2012 is circled in green: it is the year with the least recorded sea ice area, but appears to not be an extremely hot year. This trend adds the question of how sea ice area and air temperature relate, as it does not appear to be a direct connection. The red bracket indicates the area of study for this project. Graph from: NOAA National Centers for Environmental Information.</figcaption>
+        </figure>
+      </section>
+
+      <section class="social-post">
+        <div class="label">Step 2</div>
+        <h3>Data Collection</h3>
+        <p>The data for this project came from NOAA&rsquo;s Climate Data Record of Ocean Heat Fluxes, Version 2. This time series contains data readings for sensible and latent heat taken every 3 hours since 1988. This was a mountain of data to analyze! Since I&rsquo;m looking at patterns, I averaged the data together for a more clear visual representation of possible trends in heat flux. I selected data from the years 2008-2012, brought each day in R and averaged the day&rsquo;s total sensible and latent heat flux as definitive numerical values (Figure 1). I built a code to do this; it downloaded each day&rsquo;s file, and pulled out data for my study area. It closed and deleted the file, then moved onto the next. During this, it averaged sensible and latent heat flux. After the code finished running, I was left with a dataframe of average sensible and latent heat flux for 2008-2012. It took about 1 hour to complete, R then crashed and this data frame was lost. I went back and processed the data by year, saving each year as its own excel file before beginning with the next. This method change helped me better organize my data as well as preventing my computer from being overloaded with the processing steps. With all this done, I now had my &ldquo;Working Data&rdquo;, and could begin the analysis process.</p>
+        <figure class="infographic-wide">
+          <a href="../img/blog/josie_data_workflow.png" target="_blank"><img src="../img/blog/josie_data_workflow.png" alt="Flow chart in three steps: data collection from NOAA OneStop, data cleaning in R, and working data in a spreadsheet"></a>
+          <figcaption>Figure 1: &ldquo;Data Collection, Cleaning, and Working Data&rdquo;. Chart describes how data is sourced, filtered to the project&rsquo;s standards, and then produced in a workable format. Data pulled from NOAA&rsquo;s Data OneStop Website. Files pulled into R and filtered for years 2008-2012 and 60&deg; N and days averaged. Working data produced as a .csv file and re-saved as an Excel file for storage.</figcaption>
+        </figure>
+      </section>
+
+      <section class="social-post">
+        <div class="label">Step 3</div>
+        <h3>Data In Charts: First Look</h3>
+        <p>All that coding, and back into R! After exporting my average data as excel files to store, I re-loaded them into R to make a few charts. First, I plotted every day&rsquo;s sensible and latent heat flux for one year on a point graph (Figure 1). This was hard to read and noisy, so I reevaluated my strategy. I decided to average my data into monthly categories (Figure 2). I was now able to see each month&rsquo;s sensible and latent heat without being overwhelmed by the amount of data I had. After getting an understanding of my data and how I wanted to present it, I began working on my final charts.</p>
+        <figure>
+          <a href="../img/blog/josie_daily_heat_flux_2009.png" target="_blank"><img src="../img/blog/josie_daily_heat_flux_2009.png" alt="Scatter plot of daily latent and sensible heat flux through 2009"></a>
+          <figcaption>Figure 1: &ldquo;Work In Progress: Daily and Sensible Heat Flux for 2009&rdquo;; Graph shows a work in progress first look at the data, with missing labels, too many points, and lots of noise at the beginning and end of the year.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/blog/josie_monthly_data.png" target="_blank"><img src="../img/blog/josie_monthly_data.png" alt="Table of monthly average sensible and latent heat flux with their standard deviations"></a>
+          <figcaption>Figure 2: &ldquo;Data after Clean and Re-Averaging into Monthly Points&rdquo;; Data now has been sorted into 12 points one for each month. There are data for sensible heat flux, latent heat flux, and the standard deviations of both for a representation of averaging error.</figcaption>
+        </figure>
+      </section>
+
+      <section class="social-post">
+        <div class="label">Step 4</div>
+        <h3>Results and Pattern Analysis</h3>
+        <p>The data collected on heat flux can now be compared to other environmental variables! The heat flux for this area followed a strong seasonal trend, with both latent and sensible heat flux having peaks and troughs during the same months (Figure 1). 2012 was the year with record low sea ice area and high comparative air temperatures, and this graph provides an idea of how heat flux interactions could impact these factors. The pattern that sticks out most is the sensible heat troughs (summer time measurements) widening and flattening out. This indicates that more heat is being absorbed by the ocean for longer periods of time. The increasing time factor points to a longer &ldquo;warming&rdquo; period in the study area. Latent heat troughs in 2008 and 2009 are downward points, with one month being the lowest latent heat flux out of the year. 2010, 2011, and 2012 are more &ldquo;U&rdquo; shaped, with the summer months having longer times where latent heat flux is low. When latent heat flux is low, less heat is escaping the ocean into the atmosphere, meaning the ocean is retaining heat for longer periods in the summer months.</p>
+        <p>The patterns seen here point to a cumulative change in the latent and sensible heat flux in the area 60 degrees N. The winter peaks of heat leaving the ocean remain stable, while the summer has longer periods of low or no upward heat flux. The combination of these factors may be correlated with sea ice area and surface temperature. This topic may be a source of information on how the climate in the North is changing relative to the amounts and types of heat moving in and out of the ocean. The anomaly of 2012 low sea ice area may have been impacted by the heat flux trend change, as well as air temperature. There are other environmental factors to consider as well, such as larger climate patterns, CO2 and greenhouse gas interactions, and the weather patterns.</p>
+        <p>This project didn&rsquo;t answer my question on how the Atlantic and Arctic Ocean impact the Gulf of Maine, but it did reinforce the idea that the climate systems are related on a large scale. I want to look further on patterns in climate variables, as comparing them may answer some of the questions on the rates and causes of change on wider scales than the Gulf of Maine. Further research is needed to fully understand the impacts heat flux has on seasonal patterns like sea ice area and air temperature.</p>
+        <figure>
+          <a href="../img/blog/josie_heat_flux_2008_2012.png" target="_blank"><img src="../img/blog/josie_heat_flux_2008_2012.png" alt="Two line graphs of monthly latent and sensible heat flux from 2008 to 2012 with error bars, showing a seasonal cycle"></a>
+          <figcaption>Figure 1: &ldquo;Sensible and Latent Heat Flux for the years 2008-2012&rdquo; ; Shows the sensible and latent heat flux for 5 years continuously, with months denoted as month 1-60. Month 1 is January of 2008, month 2 is February 2008, and so on. Error bars noted as mean plus or minus one standard deviation. The dashed line in the Sensible heat flux graph shows the sea level. Positive values indicate heat transfer out of the ocean, and negative values indicate heat being absorbed by the ocean.</figcaption>
+        </figure>
+      </section>
+
+      <h3>About the course</h3>
+      <p>SMS 491, <em>Field Studies in Ocean and Climate Science</em>, is a hands-on research course that introduces students from diverse majors to interdisciplinary environmental monitoring in the Gulf of Maine. The course includes a five-day trip to the Hurricane Island Center for Science and Leadership before the fall semester starts, and students finish by communicating their findings in a final report.</p>
+      <p>SMS 491 was taught by Dr. Tiago Carrilho Bilo from the School of Marine Science and Climate Change Institute as part of the UMaine Undergraduate Student Environmental Research (UM-SER) Initiative, thanks to the generosity of UM-SER fund donors.</p>
+
+      <div class="author">
+        <img src="../img/blog/josie_mansisidor.jpg" alt="Josie Mansisidor">
+        <div>
+          <div class="label">Meet the author</div>
+          <strong>Josie Mansisidor</strong> is a senior at the University of Maine pursuing Earth, Life, &amp; Health Sciences &mdash; Marine Science major.
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    &copy; Ocean Circulation Group, School of Marine Sciences, University of Maine
+  </footer>
+
+</body>
+</html>
